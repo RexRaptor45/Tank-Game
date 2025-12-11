@@ -1,0 +1,240 @@
+/* ============================= */
+/*        FONDO GLOBAL          */
+/* ============================= */
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: url("https://images.unsplash.com/photo-1526483360412-f4dbaf036963?q=80&w=1920")
+    no-repeat center center fixed;
+  background-size: cover;
+  color: white;
+}
+
+/* Oscurecer ligeramente para mejor contraste */
+.page-background,
+.login-background,
+.lobby-background {
+  width: 100%;
+  min-height: 100vh;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ============================= */
+/*        TARJETAS BASE         */
+/* ============================= */
+
+.login-card,
+.lobby-card,
+.credits-card,
+.settings-card,
+.leaderboard-card {
+  width: 90%;
+  max-width: 500px;
+  padding: 28px;
+  background: rgba(20, 20, 20, 0.7);
+  border-radius: 16px;
+  backdrop-filter: blur(8px);
+  text-align: center;
+  box-shadow: 0 0 18px #0006;
+}
+
+/* ============================= */
+/*         TIPOGRAFÍA           */
+/* ============================= */
+
+.game-title {
+  font-size: 40px;
+  margin-bottom: 15px;
+  font-weight: 800;
+  color: #d4ffcf;
+  letter-spacing: 2px;
+  text-shadow: 0 0 10px #000;
+}
+
+.subtitle {
+  font-size: 18px;
+  margin: 6px 0;
+  opacity: 0.85;
+}
+
+.section-title {
+  margin-top: 25px;
+  font-size: 26px;
+  color: #c9ffb5;
+  text-decoration: underline;
+}
+
+/* ============================= */
+/*          FORMULARIOS         */
+/* ============================= */
+
+.form input {
+  width: 85%;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 16px;
+}
+
+.form input:focus {
+  border-color: #58ff93;
+  box-shadow: 0 0 8px #58ff9380;
+}
+
+.msg {
+  margin-top: 10px;
+  color: #ffb3b3;
+  font-size: 15px;
+}
+
+/* ============================= */
+/*             BOTONES          */
+/* ============================= */
+
+.btn {
+  width: 85%;
+  padding: 12px;
+  background: #25592e;
+  border: none;
+  border-radius: 10px;
+  margin-top: 10px;
+  font-size: 18px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.btn:hover {
+  background: #2f8240;
+  transform: scale(1.05);
+}
+
+.btn.big {
+  width: 100%;
+  padding: 15px;
+  font-size: 20px;
+}
+
+.btn-secondary {
+  width: 85%;
+  padding: 10px;
+  margin-top: 12px;
+  background: #2f2f2f;
+  border-radius: 10px;
+  border: 1px solid #999;
+  cursor: pointer;
+  transition: 0.25s;
+  color: white;
+}
+
+.btn-secondary:hover {
+  background: #444;
+  transform: scale(1.05);
+}
+
+.btn-link {
+  margin-top: 10px;
+  color: #b4f7c9;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 17px;
+  text-decoration: underline;
+  transition: 0.2s;
+}
+
+.btn-link:hover {
+  color: white;
+}
+
+/* ============================= */
+/*        LOBBY DISEÑO          */
+/* ============================= */
+
+.welcome-text {
+  font-size: 22px;
+  opacity: 0.9;
+}
+
+.menu-buttons {
+  width: 100%;
+  margin-top: 20px;
+}
+
+/* ============================= */
+/*         LEADERBOARD          */
+/* ============================= */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(10, 10, 10, 0.6);
+  backdrop-filter: blur(5px);
+  border-radius: 12px;
+  overflow: hidden;
+  color: white;
+}
+
+thead {
+  background: #1c4729;
+}
+
+th,
+td {
+  padding: 12px;
+  border-bottom: 1px solid #ffffff25;
+}
+
+tr:hover td {
+  background: #ffffff10;
+}
+
+/* Return button in all pages */
+.return-btn {
+  margin-top: 30px;
+  padding: 12px 22px;
+  background: #1f4f2d;
+  color: white;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: 0.25s;
+  font-size: 18px;
+}
+
+.return-btn:hover {
+  background: #2d7a47;
+  transform: scale(1.05);
+}
+
+/* ============================= */
+/*            CREDITS           */
+/* ============================= */
+
+.creators-list {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0 25px;
+}
+
+.creators-list li {
+  margin: 8px 0;
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+/* ============================= */
+/*           SETTINGS           */
+/* ============================= */
+
+.settings-card input[type="range"] {
+  width: 100%;
+  margin-top: 15px;
+}
